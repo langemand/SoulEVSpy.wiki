@@ -1,6 +1,6 @@
 Welcome to the SoulEVSpy wiki!
 
-The SoulEVSpy is an app for the Kia Soul EV. It uses a Konnwei 902 OBD-II dongle, to connect to the car.
+The SoulEVSpy is an Android app for the Kia Soul EV. It uses a Konnwei 902 OBD-II dongle, to connect to the car.
 It is also able to read some data (main battery) from the Kia Ray EV.
 
 This version of the source is based on the extensive work by Pierre-Étienne Messier and Tyrel Haveman, in https://github.com/pemessier/SoulEVSpy
