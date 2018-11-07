@@ -1,7 +1,7 @@
 Welcome to the SoulEVSpy wiki!
 
 The SoulEVSpy is an Android app for the Kia Soul EV. It uses a Konnwei 902 OBD-II dongle, to connect to the car.
-It is also able to read some data (main battery) from the Kia Ray EV.
+It is also able to read some data (main battery BMS) from the Kia Ray EV.
 
 This version of the source is based on the extensive work by Pierre-Étienne Messier and Tyrel Haveman, in https://github.com/pemessier/SoulEVSpy
 
@@ -10,7 +10,7 @@ Features:
 - Reads main battery SoC, temperatures and voltages, total voltage and current (charging/discharging), and battery fan speed
 - Reads 12 V battery voltage and LDC voltages and charging current
 - Reads status for lights and wipers
-- Reads TPMC temperature and pressure for each wheel
+- Reads TPMS temperature and pressure for each wheel
 - Reads phone GPS position and time
 
 Repeatedly stores the read data on the SD-card, interval specified in settings.
@@ -20,4 +20,5 @@ Known issues:
 - The app must be connected AFTER the car is fully turned on (car is partially turned on, if the brake pedal not pushed while turning on the car)
 
 If you install this, things can go wrong. If things go wrong, it is your responsibility! Consider yourself warned.
+
 APK for manual install: http://spjeldager.dk/elbil/app-debug-1780.apk
