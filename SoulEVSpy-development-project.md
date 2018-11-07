@@ -16,8 +16,9 @@ This version of the source is based on the extensive work by Pierre-Étienne Mes
 Repeatedly stores the read data on the SD-card, interval specified in settings.
 
 **Known issues:**
-- The auto-connect feature is broken, and cause the app to crash, if enabled.
+- The auto-connect feature is disabl (it cause the app to crash).
 - The app must be connected AFTER the car is fully turned on (car is partially turned on, if the brake pedal not pushed while turning on the car)
+Please create a new issue, if you experience problems, or have suggestions for improvements: https://github.com/langemand/SoulEVSpy/issues
 
 If you install this, things can go wrong. If things go wrong, it is your responsibility! Consider yourself warned.
 
