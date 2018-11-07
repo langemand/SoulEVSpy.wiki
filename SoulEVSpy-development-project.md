@@ -5,7 +5,7 @@ It is also able to read some data (main battery BMS) from the Kia Ray EV.
 
 This version of the source is based on the extensive work by Pierre-Étienne Messier and Tyrel Haveman, in https://github.com/pemessier/SoulEVSpy
 
-Features:
+**Features:**
 - Reads VIN-code, ambient temperature, car speed
 - Reads main battery SoC, temperatures and voltages, total voltage and current (charging/discharging), and battery fan speed
 - Reads 12 V battery voltage and LDC voltages and charging current
@@ -15,7 +15,7 @@ Features:
 
 Repeatedly stores the read data on the SD-card, interval specified in settings.
 
-Known issues:
+**Known issues:**
 - The auto-connect feature is broken, and cause the app to crash, if enabled.
 - The app must be connected AFTER the car is fully turned on (car is partially turned on, if the brake pedal not pushed while turning on the car)
 
