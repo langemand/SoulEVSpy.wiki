@@ -20,4 +20,4 @@ Please create a new issue if you experience problems, or if you have suggestions
 
 If you install this app, things can go wrong. If things go wrong, it is your responsibility! Be careful! Consider yourself warned.
 
-For installation, see: https://github.com/langemand/SoulEVSpy/blob/master/README.md
+APK installation, see: https://github.com/langemand/SoulEVSpy/blob/master/README.md
