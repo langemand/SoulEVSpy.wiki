@@ -7,7 +7,7 @@ This version of the source is based on the extensive work by Pierre-Étienne Mes
 
 **Features:**
 - Reads VIN-code, ambient temperature, car ODO and speed
-- Reads main battery SoC, deteoriation, cellblock temperatures, cell voltages, total voltage and current (charging/discharging), battery fan speed and battery heater temperatures.
+- Reads main battery SoC, deterioration, cellblock temperatures, cell voltages, total voltage and current (charging/discharging), battery fan speed and battery heater temperatures.
 - Reads 12 V battery voltage and LDC voltages and charging current
 - Reads status for lights and wipers
 - Reads TPMS temperature and pressure for each wheel
