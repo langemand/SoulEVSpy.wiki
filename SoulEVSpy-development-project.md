@@ -13,11 +13,11 @@ This version of the source is based on the extensive work by Pierre-Étienne Mes
 - Reads TPMS temperature and pressure for each wheel
 - Reads phone GPS position and time
 - In Denmark: Lists the nearest Chademo quick-chargers, and open google maps navigation when clicking.
-
-Repeatedly stores the read data on the SD-card, interval specified in settings.
+- Repeatedly stores data on the SD-card, interval specified in settings.
+- Can "replay" previously recorded data (for demo without car and OBD-II)
 
 Please create a new issue if you experience problems, or if you have suggestions for improvements: https://github.com/langemand/SoulEVSpy/issues
 
-If you install this app, things can go wrong. If things go wrong, it is your responsibility! Consider yourself warned.
+If you install this app, things can go wrong. If things go wrong, it is your responsibility! Be careful! Consider yourself warned.
 
 For installation, see: https://github.com/langemand/SoulEVSpy/blob/master/README.md
